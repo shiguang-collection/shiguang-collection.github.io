@@ -6,7 +6,7 @@ import path from 'node:path';
 // are served from the owner's DeepStorage account; new, unmapped images keep
 // the existing Pages fallback until they have been uploaded there as well.
 const source = new URL('https://shiguang-publisher-202612.jjboyboy.chatgpt.site/');
-const pages = new URL('https://lujunzhang9-lgtm.github.io/shiguang-collection/');
+const pages = new URL('https://shiguang-collection.github.io/');
 const output = path.resolve(process.env.MIRROR_OUTPUT || '_site');
 const files = new Map();
 const downloads = new Map();
